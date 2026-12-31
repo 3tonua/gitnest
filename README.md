@@ -8,6 +8,26 @@ Version 0.1.0 is read-only. It never commits, checks out, pulls, pushes, fetches
 
 Ahead/behind counts compare against local remote-tracking refs such as `origin/main`. GitNest does not fetch, so those counts are not a live view of the server.
 
+## Screenshots
+
+Window captures from this candidate. Demo mode uses fictional repositories. Real mode was scanned from a temporary fixture.
+
+### Demo, light
+
+![GitNest demo window in light appearance](docs/screenshots/demo-light.png)
+
+### Demo, dark
+
+![GitNest demo window in dark appearance](docs/screenshots/demo-dark.png)
+
+### Real fixture, light
+
+![GitNest real window in light appearance](docs/screenshots/real-light.png)
+
+### Real fixture, dark
+
+![GitNest real window in dark appearance](docs/screenshots/real-dark.png)
+
 ## Requirements
 
 - macOS 14 or later

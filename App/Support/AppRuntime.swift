@@ -1,8 +1,21 @@
+import AppKit
 import Foundation
 
 enum AppRuntime {
     static var isDemo: Bool {
         CommandLine.arguments.contains("--demo")
+    }
+
+    /// Overrides GitNest appearance only. Does not change the system appearance.
+    static var appearanceOverride: NSAppearance? {
+        guard let index = CommandLine.arguments.firstIndex(of: "--appearance"),
+              CommandLine.arguments.index(after: index) < CommandLine.arguments.endIndex
+        else { return nil }
+        switch CommandLine.arguments[CommandLine.arguments.index(after: index)] {
+        case "light": return NSAppearance(named: .aqua)
+        case "dark": return NSAppearance(named: .darkAqua)
+        default: return nil
+        }
     }
 
     static var githubURL: URL {

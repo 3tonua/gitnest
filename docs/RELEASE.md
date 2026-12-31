@@ -7,6 +7,7 @@ This document describes a local candidate build. It is not a public GitHub Relea
 - Native macOS window app for unfinished local Git work.
 - Read-only scans of folders the user chooses.
 - Demo mode: `GitNest --demo`.
+- Window screenshots in `docs/screenshots/`. `--appearance light|dark` sets GitNest appearance only and does not change the system appearance.
 
 ## What 0.1.0 does not include
 
